@@ -79,20 +79,3 @@
 | **Data Analyst** | Mr. Cooper · iamneo | 250+ SQL analytics tasks · Power BI/Tableau dashboards · SSIS ETL |
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeril-l&show_icons=true&hide_border=true&theme=default" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeril-l&layout=compact&hide_border=true&theme=default" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeril-l&hide_border=true" alt="Streak Stats"/>
-</p>
-
----
-
-<p align="center">
-  <i>💡 Replace <code>jeril-l</code> above with your actual GitHub handle to activate the stats cards.</i>
-</p>
